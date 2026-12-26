@@ -264,8 +264,8 @@ python -m unittest discover -s tests -v
 
 - 本仓库（暂无 DOI，归档后会在 `CITATION.cff` 回填真实 DOI）：songwen. *orthofinder2mcscanx*. 2026. https://github.com/SinoDragunov/orthofinder2mcscanx
 - Emms DM, Liu Y, Belcher L, Holmes J, Kelly S. OrthoFinder: improved phylogenetic orthology inference with enhanced accuracy and scalability. *Nature Methods*. 2026 Jul;23(7):1327-1333. doi:10.1038/s41592-026-03126-6.
-- Emms DM, Kelly S. OrthoFinder: phylogenetic orthology inference for comparative genomics. *Genome Biology*. 2019;20:238. doi:10.1186/s13059-019-1832-y
-- Wang Y, Tang H, DeBarry JD, et al. MCScanX: a toolkit for detection and evolutionary analysis of gene synteny and collinearity. *Nucleic Acids Research*. 2012;40(7):e49. doi:10.1093/nar/gkr1293
+- Emms DM, Kelly S. OrthoFinder: phylogenetic orthology inference for comparative genomics. *Genome Biology*. 2019;20:238. doi:10.1186/s13059-019-1832-y.
+- Wang Y, Tang H, DeBarry JD, et al. MCScanX: a toolkit for detection and evolutionary analysis of gene synteny and collinearity. *Nucleic Acids Research*. 2012;40(7):e49. doi:10.1093/nar/gkr1293.
 
 机器可读引用信息见 [`CITATION.cff`](CITATION.cff)。
 
