@@ -22,3 +22,24 @@ keywords:
   - collinearity
   - orthofinder
   - mcscanx
+references:
+  - type: article
+    title: "OrthoFinder: improved phylogenetic orthology inference with enhanced accuracy and scalability"
+    authors:
+      - family-names: Emms
+        given-names: "D. M."
+      - family-names: Liu
+        given-names: "Y."
+      - family-names: Belcher
+        given-names: "L. J."
+      - family-names: Holmes
+        given-names: "J."
+      - family-names: Kelly
+        given-names: "S. L."
+    journal: "Nature Methods"
+    volume: 23
+    issue: 7
+    start: 1327
+    end: 1333
+    year: 2026
+    doi: "10.1038/s41592-026-03126-6"

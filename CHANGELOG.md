@@ -10,6 +10,7 @@
 - `examples/`：最小合成数据与预期输出。
 - `tests/`：13 个基于标准库 unittest 的测试（通过子进程验证 CLI 行为与输出）。
 - `README.md` 与 `README.en.md`：中英文两版说明，含参数表（目的、默认值、必选）与输出列含义、示例、错误排查和已知限制。
+- 引用部分增补 OrthoFinder 2026 *Nature Methods* 论文（含 PubMed 更正信息）；`CITATION.cff` 增加对应 `references` 条目。
 - `.github/workflows/tests.yml`：在 Python 3.9、3.11、3.13 上运行测试。
 
 ### Known limitations
