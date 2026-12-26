@@ -1,0 +1,4 @@
+##gff-version 3
+chr01	src	mRNA	1001	1500	.	+	.	ID=SRC_T1;Parent=SRC_G1
+chr01	src	mRNA	1201	1500	.	+	.	ID=SRC_T2;Parent=SRC_G2
+chr02	src	mRNA	2001	2600	.	-	.	ID=SRC_T3;Parent=SRC_G3

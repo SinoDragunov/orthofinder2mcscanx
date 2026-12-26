@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use orthofinder2mcscanx, please cite it as below."
+type: software
+title: "orthofinder2mcscanx: OrthoFinder-to-MCScanX_h data preparation scripts"
+license: MIT
+repository-code: "https://github.com/SinoDragunov/orthofinder2mcscanx"
+url: "https://github.com/SinoDragunov/orthofinder2mcscanx"
+authors:
+  - family-names: Song
+    given-names: Wen
+    alias: "songwen"
+    email: "sinosongwen@outlook.com"
+    affiliation: "College of Horticulture, South China Agricultural University"
+abstract: >-
+  Two standard-library Python scripts that convert GFF3 annotations and
+  OrthoFinder Orthologues/Orthogroups TSV tables into the three-column .gff
+  and two-column .homology input files required by MCScanX_h.
+keywords:
+  - bioinformatics
+  - comparative-genomics
+  - synteny
+  - collinearity
+  - orthofinder
+  - mcscanx
