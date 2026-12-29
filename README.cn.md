@@ -1,6 +1,6 @@
 # orthofinder2mcscanx
 
-中文 | [English](README.en.md)
+中文 | [English](README.md)
 
 [![tests](https://github.com/SinoDragunov/orthofinder2mcscanx/actions/workflows/tests.yml/badge.svg)](https://github.com/SinoDragunov/orthofinder2mcscanx/actions)
 
