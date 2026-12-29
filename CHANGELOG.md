@@ -2,6 +2,11 @@
 
 本仓库不使用版本号；本文件按日期记录值得用户注意的变化。格式参考 Keep a Changelog。
 
+## 2026-12-29
+
+### Changed
+- `.github/workflows/tests.yml`：`actions/checkout` 与 `actions/setup-python` 升级到 v7（Node.js 24），消除 Node.js 20 弃用警告。
+
 ## 2026-12-26
 
 ### Added
